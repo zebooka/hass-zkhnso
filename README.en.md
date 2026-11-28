@@ -16,11 +16,11 @@ An integration for the ЖКХНСО.рф housing and utility service in Home Ass
 
 ## Installation
 
-### HACS
+### Marketplace or HACS (recommended)
 
 [![Open your Home Assistant instance and show the repository in the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=zebooka&repository=hass-zkhnso&category=integration)
 
-1. Open **HACS** in Home Assistant and search for **ЖКХНСО** (or use the button above).
+1. Open **Settings → Marketplace** (for Home Assistant 2026.11+) or **HACS** and search for **ЖКХНСО** (or use the button above).
 2. Open **ЖКХНСО**, select **Download**, and confirm the action.
 3. Restart Home Assistant, then continue with [Configuration](#configuration).
 

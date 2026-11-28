@@ -16,11 +16,11 @@
 
 ## Установка
 
-### HACS
+### Marketplace или HACS (рекомендуется)
 
 [![Откройте свой экземпляр Home Assistant и перейдите к репозиторию в магазине Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=zebooka&repository=hass-zkhnso&category=integration)
 
-1. Откройте **HACS** в Home Assistant и выполните поиск **ЖКХНСО** (или воспользуйтесь кнопкой выше).
+1. Откройте **Настройки → Marketplace** (для Home Assistant 2026.11+) или **HACS** и выполните поиск **ЖКХНСО** (или воспользуйтесь кнопкой выше).
 2. Откройте **ЖКХНСО**, выберите **Скачать** (Download) и подтвердите действие.
 3. Перезапустите Home Assistant, а затем перейдите к разделу [Настройка](#Настройка).
 
